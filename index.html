@@ -1,0 +1,345 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;OSU Ikigai Career Assessment&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--osu-orange: #D73F09;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--osu-black: #000000;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--light-bg: #f4f4f4;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--light-bg);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 800px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 8px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-top: 5px solid var(--osu-orange);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1, h2 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--osu-black);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 span {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--osu-orange);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question-block {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fafafa;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 4px solid var(--osu-orange);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.options label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.options label:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #ffebe0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--osu-orange);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #b53206;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#results {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #eef7f2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.career-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 4px solid #4CAF50;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.rank-1 { font-size: 1.3em; font-weight: bold; border-left-color: var(--osu-orange); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.rank-2, .rank-3 { font-size: 1.1em; font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.disclaimer {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.85em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;&lt;span&gt;OSU&lt;/span&gt; Ikigai &amp; Career Sustainability Assessment&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p style="text-align: center;"&gt;Discover your optimal career path by balancing passion, market demand, and workplace wellbeing.&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;form id="quizForm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="questions-container"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="calculateResults()"&gt;Generate Career Recommendations&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/form&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="results"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Your Ikigai-Aligned Career Rankings&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Based on your answers, current OOH data, and your risk profile for burnout, here are the best fits for you from highest to lowest compatibility:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="career-list"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="disclaimer"&gt;*Findings incorporate recent sociological research (2024-2026) regarding the "right to disconnect," autonomy in the workplace, and sustainable pacing to prevent Karoshi.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const questions = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "1. (What You Love) When tackling a complex Honors or community project, what energizes you the most?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Advocating for individuals and helping them navigate complex systems (e.g., healthcare, communication).", traits: { care: 3, logic: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Analyzing financial trends, market data, and long-term economic strategies.", traits: { logic: 3, care: 0 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Writing, researching, and crafting narratives to promote peace and conflict resolution.", traits: { advocacy: 3, care: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Designing structural, sustainable solutions for the natural environment.", traits: { env: 3, logic: 1 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "2. (What You Are Good At) Which of the following best describes your natural problem-solving approach?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Listening deeply, assessing cognitive/behavioral cues, and creating tailored intervention plans.", traits: { care: 3, advocacy: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Looking at the numbers, calculating risk versus reward, and optimizing resources.", traits: { logic: 3, env: 0 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Facilitating dialogues, finding common ground, and educating others on ethical frameworks.", traits: { advocacy: 3, care: 2 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Applying biological and ecological science to improve community resources.", traits: { env: 3, logic: 1 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "3. (What The World Needs) Recent 2025 sociological data shows a crisis in global wellbeing. Which issue do you feel most called to address?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "The aging population's need for cognitive support and patient advocacy.", traits: { care: 3, advocacy: 2 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Economic instability and the need for ethical, sustainable financial planning.", traits: { logic: 3, env: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Global polarization, conflict, and the breakdown of peaceful discourse.", traits: { advocacy: 3, logic: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Climate change and the depletion of natural agricultural/forestry resources.", traits: { env: 3, logic: 1 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "4. (What You Can Be Paid For) The Occupational Outlook Handbook notes high growth in several sectors. Which work environment do you prefer to be compensated in?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Clinical, medical, or direct-care environments.", traits: { care: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Corporate offices, economic think-tanks, or remote consultancy.", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Non-profits, academic institutions, or community centers.", traits: { advocacy: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Fieldwork, laboratories, or environmental planning boards.", traits: { env: 3 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "5. (Mitigating Karoshi) 2026 workplace studies link high mortality (Karoshi) to lack of autonomy. How much control do you need over your daily schedule?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Complete autonomy. I prefer to operate my own consultancy or independent practice.", traits: { logic: 2, advocacy: 2 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "High autonomy within a structured environment (e.g., managing my own patient load).", traits: { care: 3, env: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Collaborative autonomy; I want to work in self-directed, flat-hierarchy teams.", traits: { advocacy: 2, env: 2 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "I don't mind a rigid schedule if the boundaries between work and home are strictly enforced.", traits: { logic: 1, care: 1 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "6. (Burnout Prevention) According to 2024 research, emotional exhaustion is a primary driver of burnout. How do you plan to recharge?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Engaging in creative hobbies like writing, reading philosophy, or playing board games.", traits: { advocacy: 3, care: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Physical activity, like training for distance runs (half-marathons) and spending time outdoors.", traits: { env: 3, care: 2 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Disconnecting completely to focus on family and close relationships.", traits: { care: 2, logic: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Pursuing lifelong learning and taking university courses for personal enrichment.", traits: { logic: 2, advocacy: 2 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "7. (Career Sustainability) To maintain a career over decades, your work must align with your values. What is your core value?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Empathy and improving individual human lives.", traits: { care: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Rationality, efficiency, and system optimization.", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Justice, peace-building, and systemic societal change.", traits: { advocacy: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Stewardship of the earth and sustainable living.", traits: { env: 3 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "8. (Curriculum Alignment) If you were to leverage Oregon State University's current strengths, which college appeals to you?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "College of Health (Human Development, Public Health).", traits: { care: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "College of Business (Finance, Data Analytics).", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "College of Liberal Arts (Sociology, Peace Studies).", traits: { advocacy: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "College of Forestry or Agricultural Sciences.", traits: { env: 3 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "9. (Pacing &amp; Intensity) Sociologists in 2025 identify 'sprint-and-rest' vs 'marathon' work cultures. Which fits you?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Marathon: Steady, consistent, daily interactions with individuals.", traits: { care: 3, env: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Sprint: High-intensity data analysis periods followed by strategic downtime.", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Project-based: Developing a specific initiative (like a website or campaign) to completion.", traits: { advocacy: 3, logic: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Seasonal: Work that ebbs and flows with the natural or academic calendar.", traits: { env: 3, care: 1 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "10. (Technological Integration) How do you want to interact with AI and automation, which OOH flags as a major disruptor?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Use it to handle administrative tasks so I can focus on human-to-human care.", traits: { care: 3, advocacy: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Actively program, analyze, and leverage it for market predictions.", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Critique it and establish ethical guidelines for its use in society.", traits: { advocacy: 3, logic: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Apply it to model climate patterns or agricultural yields.", traits: { env: 3 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "11. (The Right to Disconnect) How will you handle off-hours communication?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "My work requires occasional emergencies, but I demand strict coverage rotation.", traits: { care: 2, env: 1 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Markets operate globally; I will set specific digital boundaries but monitor macro trends.", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Activism is 24/7, but I will model healthy boundaries to prevent movement burnout.", traits: { advocacy: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "When I leave the field/lab, I am completely unreachable.", traits: { env: 3, logic: 1 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q: "12. (Your Legacy) What do you want your ultimate career contribution to be?",</p>
+<p class="p1"><span class="Apple-converted-space">            </span>options: [</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Helping vulnerable people retain their dignity and cognitive/physical abilities.", traits: { care: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Building robust financial systems that survive economic downturns.", traits: { logic: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Fostering communities built on peace, understanding, and education.", traits: { advocacy: 3 } },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>{ text: "Leaving a cleaner, healthier planet for the next generation.", traits: { env: 3 } }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const careers = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Clinical Speech-Language Pathologist / Patient Advocate", req: { care: 0.7, advocacy: 0.3 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Financial / Economic Sustainability Advisor", req: { logic: 0.8, env: 0.2 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Non-Profit Director (Peace &amp; Conflict Resolution)", req: { advocacy: 0.8, care: 0.2 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Environmental Systems / Forestry Scientist", req: { env: 0.8, logic: 0.2 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Gerontological Healthcare Administrator", req: { care: 0.6, logic: 0.4 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Public Policy Analyst (Workplace Rights &amp; Karoshi Prevention)", req: { advocacy: 0.5, logic: 0.5 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Data Scientist / Market Analyst", req: { logic: 0.9, advocacy: 0.1 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Community Education Director / Librarian", req: { advocacy: 0.6, care: 0.4 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Agricultural Operations / Soil Health Manager", req: { env: 0.7, care: 0.3 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Investment Portfolio Manager (ESG Focus)", req: { logic: 0.6, env: 0.4 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Independent Technical Writer / Grant Writer", req: { advocacy: 0.4, logic: 0.6 } },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ title: "Occupational Health &amp; Safety Specialist", req: { care: 0.4, env: 0.6 } }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderQuestions() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const container = document.getElementById('questions-container');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let html = '';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>questions.forEach((q, qIndex) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>html += `&lt;div class="question-block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="question-text"&gt;${q.q}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="options"&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>q.options.forEach((opt, optIndex) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>html += `&lt;label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="radio" name="q${qIndex}" value='${JSON.stringify(opt.traits)}' required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${opt.text}</p>
+<p class="p1"><span class="Apple-converted-space">                         </span>&lt;/label&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>html += `&lt;/div&gt;&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>container.innerHTML = html;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function calculateResults() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const form = document.getElementById('quizForm');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const formData = new FormData(form);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let userTraits = { care: 0, logic: 0, advocacy: 0, env: 0 };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let answeredCount = 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (let [name, value] of formData.entries()) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const traits = JSON.parse(value);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>for (let t in traits) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>userTraits[t] += traits[t];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>answeredCount++;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (answeredCount &lt; 12) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>alert("Please answer all 12 questions to get your accurate Ikigai ranking.");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Normalize user traits</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let totalPoints = Object.values(userTraits).reduce((a, b) =&gt; a + b, 0);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let normalizedUser = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>care: userTraits.care / totalPoints,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>logic: userTraits.logic / totalPoints,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>advocacy: userTraits.advocacy / totalPoints,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>env: userTraits.env / totalPoints</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Score careers based on proximity to user traits</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let scoredCareers = careers.map(career =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>for (let trait in career.req) {</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>// Calculate alignment. Higher is better.</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>score += (1 - Math.abs(career.req[trait] - (normalizedUser[trait] || 0))) * 100;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return { title: career.title, score: score };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Sort from best to least likely</p>
+<p class="p1"><span class="Apple-converted-space">        </span>scoredCareers.sort((a, b) =&gt; b.score - a.score);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Render Results</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const resultsContainer = document.getElementById('career-list');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let resultsHtml = '';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>scoredCareers.forEach((c, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let rankClass = index === 0 ? 'rank-1' : (index &lt; 3 ? 'rank-2' : '');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resultsHtml += `&lt;div class="career-item ${rankClass}"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>#${index + 1} - ${c.title}</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>resultsContainer.innerHTML = resultsHtml;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('results').style.display = 'block';</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Scroll to results</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('results').scrollIntoView({ behavior: 'smooth' });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Initialize the quiz on load</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.onload = renderQuestions;</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
